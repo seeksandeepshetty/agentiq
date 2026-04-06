@@ -51,6 +51,53 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Contact form submission
+  // Note: Web3Forms access keys are public by design — they are domain-allowlisted
+  // on the Web3Forms dashboard, so exposing the key here is intentional and safe.
+  const contactForm = document.getElementById('contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = contactForm.querySelector('button[type="submit"]');
+      const status = document.getElementById('form-status');
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      if (status) status.style.display = 'none';
+
+      const formData = new FormData(contactForm);
+      formData.append('access_key', '7c146da7-2e37-4573-b26b-f84e4709b17a');
+      formData.append('subject', 'New AgentIQ Inquiry');
+
+      const showError = () => {
+        if (status) {
+          status.textContent = 'Something went wrong. Please try again or email us directly.';
+          status.style.color = '#ef4444';
+          status.style.display = 'block';
+        }
+        btn.disabled = false;
+        btn.textContent = 'Send Message';
+      };
+
+      const timeout = setTimeout(showError, 10000);
+
+      try {
+        const response = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          body: formData
+        });
+        clearTimeout(timeout);
+        if (response.ok) {
+          window.location.href = '/thank-you';
+        } else {
+          showError();
+        }
+      } catch {
+        clearTimeout(timeout);
+        showError();
+      }
+    });
+  }
+
   // Active nav link
   const currentPath = window.location.pathname.replace(/\/$/, '') || '/';
   document.querySelectorAll('.nav a').forEach(link => {

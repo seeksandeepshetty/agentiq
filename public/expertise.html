@@ -12,22 +12,65 @@
   <meta property="og:url" content="https://agentiq.cx/expertise">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AgentIQ">
+  <meta property="og:image" content="https://agentiq.cx/images/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Expertise — AgentIQ">
+  <meta name="twitter:description" content="Google Cloud CX, multi-agent architectures, and enterprise CCaaS platform expertise.">
+  <meta name="twitter:image" content="https://agentiq.cx/images/og-default.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/css/variables.css">
-  <link rel="stylesheet" href="/css/base.css">
-  <link rel="stylesheet" href="/css/layout.css">
-  <link rel="stylesheet" href="/css/components.css">
-  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="preload" href="/css/styles.css" as="style">
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentiq.cx/" },
+      { "@type": "ListItem", "position": 2, "name": "Expertise", "item": "https://agentiq.cx/expertise" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Are you a Google Cloud Partner?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We hold multiple Google Cloud certifications and have deep expertise in Google's Customer Engagement Suite. We work closely with Google's CX field teams and ecosystem." }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a multi-agent system?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A multi-agent system uses multiple specialized AI agents that work together — one handles voice calls, another manages chat, a third handles scheduling, and an orchestrator routes between them. This creates more capable, resilient, and maintainable AI systems than a single monolithic bot." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you work with our existing contact center platform?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We have direct integration experience with Genesys, Avaya, Cisco, Twilio, and UJET, including SIP, RTP, WebRTC, and gRPC protocols. We enhance your existing infrastructure rather than requiring a rip-and-replace." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you only work with Google Cloud?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Google Cloud is our primary and deepest expertise, but we also work with AWS and Azure. We recommend the platform that best serves your specific requirements and existing infrastructure." }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <header class="header">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <button class="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
@@ -181,12 +224,13 @@
 
   <footer class="footer">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <nav class="footer-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/sandeep-shetty-1b692147" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>

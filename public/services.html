@@ -12,22 +12,92 @@
   <meta property="og:url" content="https://agentiq.cx/services">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AgentIQ">
+  <meta property="og:image" content="https://agentiq.cx/images/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Services — AgentIQ">
+  <meta name="twitter:description" content="CX modernization, agentic AI, contact center transformation, and cloud migration services for enterprises.">
+  <meta name="twitter:image" content="https://agentiq.cx/images/og-default.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/css/variables.css">
-  <link rel="stylesheet" href="/css/base.css">
-  <link rel="stylesheet" href="/css/layout.css">
-  <link rel="stylesheet" href="/css/components.css">
-  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="preload" href="/css/styles.css" as="style">
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentiq.cx/" },
+      { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://agentiq.cx/services" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "AgentIQ",
+    "url": "https://agentiq.cx/services",
+    "description": "CX modernization, agentic AI, contact center transformation, and cloud migration services for enterprises.",
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Consulting Services",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CX Modernization", "description": "Transform legacy customer experience into intelligent, seamless journeys across every channel." }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Agentic AI", "description": "Design and deploy autonomous AI agents that reason, decide, and act on behalf of your business." }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Agent Empowerment", "description": "Supercharge your human agents with AI-powered coaching, real-time assist, and knowledge at their fingertips." }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Next-Gen Contact Center", "description": "Reimagine your contact center with cloud-native platforms, intelligent routing, and omnichannel orchestration." }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CX Insights & Analytics", "description": "Turn every customer interaction into actionable intelligence that drives decisions." }},
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud Migration", "description": "Migrate your CX infrastructure to the cloud with zero disruption and enterprise-grade security." }}
+      ]
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What industries do you work with?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We work across industries including telecom, healthcare, retail, financial services, and technology. Our CX transformation methodology is industry-agnostic, while our solutions are tailored to each sector's specific requirements." }
+      },
+      {
+        "@type": "Question",
+        "name": "What size companies do you typically work with?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We primarily work with mid-market and enterprise organizations that have established contact center operations and are looking to modernize with AI and cloud-native platforms." }
+      },
+      {
+        "@type": "Question",
+        "name": "Which cloud platforms do you support?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We have deep expertise in Google Cloud (our primary platform), with additional capabilities across AWS and Microsoft Azure. We recommend the platform that best fits your existing infrastructure and goals." }
+      },
+      {
+        "@type": "Question",
+        "name": "How long does a typical engagement take?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Engagements range from 2-4 week assessments to multi-month transformation programs. We scope every engagement based on your specific needs and deliver in iterative sprints." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you integrate with existing contact center platforms?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We have hands-on integration experience with Genesys, Avaya, Cisco, Twilio, UJET, and other major CCaaS platforms. We work with your existing infrastructure, not against it." }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
   <header class="header">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <button class="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
@@ -57,37 +127,37 @@
         <div class="services-grid">
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
             <h3>CX Modernization</h3>
             <p>Transform legacy customer experience into intelligent, seamless journeys across every channel. We assess your current CX landscape, map customer journeys, identify friction points, and design a modernization roadmap that delivers measurable results.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v2"/><path d="M15 2v2"/><path d="M9 20v2"/><path d="M15 20v2"/><path d="M2 9h2"/><path d="M2 15h2"/><path d="M20 9h2"/><path d="M20 15h2"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v2"/><path d="M15 2v2"/><path d="M9 20v2"/><path d="M15 20v2"/><path d="M2 9h2"/><path d="M2 15h2"/><path d="M20 9h2"/><path d="M20 15h2"/></svg></div>
             <h3>Agentic AI</h3>
             <p>Design and deploy autonomous AI agents that reason, decide, and act on behalf of your business. From single-purpose bots to multi-agent ecosystems, we architect intelligent systems that handle complex customer interactions end-to-end.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
             <h3>Agent Empowerment</h3>
             <p>Supercharge your human agents with AI-powered coaching, real-time assist, and knowledge at their fingertips. We implement Agent Assist, AI Coach, smart summarization, and sentiment analysis to elevate every interaction.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
             <h3>Next-Gen Contact Center</h3>
             <p>Reimagine your contact center with cloud-native platforms, intelligent routing, and omnichannel orchestration. We design and deploy modern contact center architectures that integrate voice, chat, email, and messaging into a unified experience.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
             <h3>CX Insights & Analytics</h3>
             <p>Turn every customer interaction into actionable intelligence that drives decisions. We build analytics pipelines, conversation intelligence platforms, and real-time dashboards that surface what matters most.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><path d="M12 13v6"/><path d="M9 16l3-3 3 3"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><path d="M12 13v6"/><path d="M9 16l3-3 3 3"/></svg></div>
             <h3>Cloud Migration</h3>
             <p>Migrate your CX infrastructure to the cloud with zero disruption. We handle architecture design, platform selection, data migration, integration, and cutover planning for a smooth transition.</p>
           </div>
@@ -102,28 +172,70 @@
         <div class="section-header fade-in">
           <h2>How We Work</h2>
           <hr class="divider">
-          <p>A proven approach to CX transformation, from initial assessment to ongoing optimization.</p>
+          <p>A structured engagement model built from real enterprise transformations. We move fast without cutting corners — from discovery to production in weeks, not months.</p>
         </div>
-        <div class="process fade-in">
-          <div class="process-step">
-            <span class="process-number">1</span>
-            <span class="process-label">Assess</span>
+        <div class="engagement-flow fade-in">
+
+          <div class="engagement-step">
+            <div class="engagement-node">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              <span class="engagement-index">01</span>
+            </div>
+            <div class="engagement-content">
+              <h3>Discovery</h3>
+              <p>Assess your CX landscape, identify high-impact use cases, and define the KPIs that will measure success.</p>
+              <span class="engagement-time">1–2 weeks</span>
+            </div>
           </div>
-          <span class="process-arrow">&rarr;</span>
-          <div class="process-step">
-            <span class="process-number">2</span>
-            <span class="process-label">Design</span>
+
+          <div class="engagement-connector" aria-hidden="true">
+            <svg width="32" height="16" viewBox="0 0 32 16" fill="none"><path d="M0 8 H26 M20 2 L28 8 L20 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
-          <span class="process-arrow">&rarr;</span>
-          <div class="process-step">
-            <span class="process-number">3</span>
-            <span class="process-label">Deploy</span>
+
+          <div class="engagement-step">
+            <div class="engagement-node">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              <span class="engagement-index">02</span>
+            </div>
+            <div class="engagement-content">
+              <h3>Solution Architecture</h3>
+              <p>Design target-state architecture, map integrations to your platforms, and set pilot success criteria.</p>
+              <span class="engagement-time">1–2 weeks</span>
+            </div>
           </div>
-          <span class="process-arrow">&rarr;</span>
-          <div class="process-step">
-            <span class="process-number">4</span>
-            <span class="process-label">Optimize</span>
+
+          <div class="engagement-connector" aria-hidden="true">
+            <svg width="32" height="16" viewBox="0 0 32 16" fill="none"><path d="M0 8 H26 M20 2 L28 8 L20 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </div>
+
+          <div class="engagement-step">
+            <div class="engagement-node">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+              <span class="engagement-index">03</span>
+            </div>
+            <div class="engagement-content">
+              <h3>Pilot</h3>
+              <p>Rapidly build and validate in a controlled environment — no production disruption — and demo to stakeholders.</p>
+              <span class="engagement-time">2–6 weeks</span>
+            </div>
+          </div>
+
+          <div class="engagement-connector" aria-hidden="true">
+            <svg width="32" height="16" viewBox="0 0 32 16" fill="none"><path d="M0 8 H26 M20 2 L28 8 L20 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div class="engagement-step">
+            <div class="engagement-node">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+              <span class="engagement-index">04</span>
+            </div>
+            <div class="engagement-content">
+              <h3>Scale</h3>
+              <p>Roll out channel by channel, measure against your KPIs, and expand the roadmap as results compound.</p>
+              <span class="engagement-time">Ongoing</span>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
@@ -153,7 +265,7 @@
 
         <div class="faq-item fade-in">
           <div class="faq-question">How long does a typical engagement take?</div>
-          <div class="faq-answer">Engagements range from 2-4 week assessments to multi-month transformation programs. We scope every engagement based on your specific needs and deliver in iterative sprints.</div>
+          <div class="faq-answer">Our four-phase engagement model typically runs 6–10 weeks from Discovery through a working Pilot. Discovery and Solution Architecture each take 1–2 weeks, followed by a 2–6 week Pilot. Scaling to full production is an ongoing program shaped by your roadmap and pace.</div>
         </div>
 
         <div class="faq-item fade-in">
@@ -176,12 +288,13 @@
 
   <footer class="footer">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <nav class="footer-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/sandeep-shetty-1b692147" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>

@@ -1,1 +1,5 @@
 .firebase/
+data/
+.DS_Store
+firebase-debug.log
+.netlify/

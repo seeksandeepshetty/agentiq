@@ -12,43 +12,38 @@
   <meta property="og:url" content="https://agentiq.cx/about">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AgentIQ">
+  <meta property="og:image" content="https://agentiq.cx/images/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About — AgentIQ">
+  <meta name="twitter:description" content="Founded by a 20+ year enterprise solutions architect with deep expertise in CX modernization and Google Cloud AI.">
+  <meta name="twitter:image" content="https://agentiq.cx/images/og-default.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="/css/variables.css">
-  <link rel="stylesheet" href="/css/base.css">
-  <link rel="stylesheet" href="/css/layout.css">
-  <link rel="stylesheet" href="/css/components.css">
-  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="preload" href="/css/styles.css" as="style">
+  <link rel="stylesheet" href="/css/styles.css">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Sandeep Shetty",
-    "jobTitle": "Founder & Principal Consultant",
-    "worksFor": {
-      "@type": "Organization",
-      "name": "AgentIQ",
-      "url": "https://agentiq.cx"
-    },
-    "knowsAbout": [
-      "Customer Experience",
-      "Contact Center Transformation",
-      "Google Cloud AI",
-      "Conversational AI",
-      "Multi-Agent Systems"
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentiq.cx/" },
+      { "@type": "ListItem", "position": 2, "name": "About", "item": "https://agentiq.cx/about" }
     ]
   }
   </script>
+
+
 </head>
 <body>
 
   <header class="header">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <button class="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
@@ -81,41 +76,6 @@
           <hr class="divider" style="margin-left: 0;">
           <p style="margin-bottom: var(--space-md);">Most enterprises know they need to modernize their customer experience. But the gap between recognizing the opportunity and actually executing on it is enormous. Legacy systems, fragmented channels, and the sheer pace of AI innovation make it hard to know where to start — or who to trust.</p>
           <p>AgentIQ was founded to bridge that gap. We bring 20+ years of hands-on enterprise CX architecture experience directly to organizations that need it — without the overhead, slow timelines, or one-size-fits-all playbooks of large consulting firms.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Founder -->
-    <section class="section" style="background: var(--bg-secondary);">
-      <div class="container">
-        <div class="founder-section fade-in">
-          <div class="founder-photo">
-            <span>Photo</span>
-          </div>
-          <div class="founder-bio">
-            <h3>Sandeep Shetty</h3>
-            <p class="founder-title">Founder & Principal Consultant</p>
-            <p>Enterprise Solutions Architect with 20+ years of experience leading CX modernization and contact center transformation programs at scale.</p>
-            <p>Most recently led AI-powered CX initiatives at <strong>PTP</strong> and <strong>Capgemini</strong>, architecting solutions for Fortune 500 clients across telecom, healthcare, and retail. Directed teams of 50+ engineers and architected systems handling millions of customer interactions annually.</p>
-            <p>Deep, hands-on expertise across the full Google Cloud AI stack — from Dialogflow CX and Vertex AI to multi-agent architectures using ADK and MCP. Proven track record integrating AI with enterprise CCaaS platforms including Genesys, Avaya, Cisco, and Twilio.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Certifications -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header fade-in">
-          <h2>Certifications</h2>
-          <hr class="divider">
-        </div>
-        <div class="certs-grid fade-in">
-          <div class="cert-item">Google Cloud Professional Cloud Architect</div>
-          <div class="cert-item">Google Cloud Professional ML Engineer</div>
-          <div class="cert-item">Google Cloud Professional DevOps Engineer</div>
-          <div class="cert-item">Google Cloud Generative AI Leader</div>
-          <div class="cert-item">Google Cloud Digital Leader</div>
         </div>
       </div>
     </section>
@@ -161,12 +121,13 @@
 
   <footer class="footer">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <nav class="footer-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/sandeep-shetty-1b692147" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>

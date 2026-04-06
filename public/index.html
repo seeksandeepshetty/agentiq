@@ -13,11 +13,13 @@
   <meta property="og:url" content="https://agentiq.cx/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="AgentIQ">
+  <meta property="og:image" content="https://agentiq.cx/images/og-default.png">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AgentIQ — CX Modernization & Agentic AI Consulting">
   <meta name="twitter:description" content="Transform legacy customer experience with intelligent agent systems, contact center modernization, and agentic AI.">
+  <meta name="twitter:image" content="https://agentiq.cx/images/og-default.png">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,11 +27,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="/css/variables.css">
-  <link rel="stylesheet" href="/css/base.css">
-  <link rel="stylesheet" href="/css/layout.css">
-  <link rel="stylesheet" href="/css/components.css">
-  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="preload" href="/css/styles.css" as="style">
+  <link rel="stylesheet" href="/css/styles.css">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -37,20 +36,39 @@
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
     "name": "AgentIQ",
+    "alternateName": "AgentIQ.CX",
     "url": "https://agentiq.cx",
-    "description": "CX Modernization & Agentic AI Consulting",
+    "logo": "https://agentiq.cx/images/logo.png",
+    "image": "https://agentiq.cx/images/og-default.png",
+    "description": "CX Modernization & Agentic AI Consulting. We help enterprises modernize customer experience through intelligent agent systems, contact center transformation, and Google Cloud AI solutions.",
     "founder": {
       "@type": "Person",
       "name": "Sandeep Shetty",
-      "jobTitle": "Founder & Principal Consultant"
+      "jobTitle": "Founder & Principal Consultant",
+      "sameAs": "https://www.linkedin.com/in/sandeep-shetty-1b692147"
     },
+    "email": "info@agentiq.cx",
     "areaServed": "US",
+    "sameAs": [
+      "https://www.linkedin.com/in/sandeep-shetty-1b692147"
+    ],
     "serviceType": [
       "CX Modernization",
       "Agentic AI Consulting",
       "Contact Center Transformation",
       "Conversational AI",
       "Cloud Migration"
+    ],
+    "knowsAbout": [
+      "Google Cloud Customer Engagement Suite",
+      "Dialogflow CX",
+      "Vertex AI",
+      "Gemini",
+      "Multi-Agent Systems",
+      "Genesys",
+      "Avaya",
+      "Cisco",
+      "Twilio"
     ]
   }
   </script>
@@ -60,7 +78,7 @@
   <!-- Header -->
   <header class="header">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <button class="nav-toggle" aria-label="Toggle navigation">
         <span></span><span></span><span></span>
       </button>
@@ -103,37 +121,37 @@
         <div class="services-grid">
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
             <h3>CX Modernization</h3>
             <p>Transform legacy customer experience into intelligent, seamless journeys across every channel.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v2"/><path d="M15 2v2"/><path d="M9 20v2"/><path d="M15 20v2"/><path d="M2 9h2"/><path d="M2 15h2"/><path d="M20 9h2"/><path d="M20 15h2"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v2"/><path d="M15 2v2"/><path d="M9 20v2"/><path d="M15 20v2"/><path d="M2 9h2"/><path d="M2 15h2"/><path d="M20 9h2"/><path d="M20 15h2"/></svg></div>
             <h3>Agentic AI</h3>
             <p>Design and deploy autonomous AI agents that reason, decide, and act on behalf of your business.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
             <h3>Agent Empowerment</h3>
             <p>Supercharge your human agents with AI-powered coaching, real-time assist, and knowledge at their fingertips.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
             <h3>Next-Gen Contact Center</h3>
             <p>Reimagine your contact center with cloud-native platforms, intelligent routing, and omnichannel orchestration.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
             <h3>CX Insights & Analytics</h3>
             <p>Turn every customer interaction into actionable intelligence that drives decisions.</p>
           </div>
 
           <div class="card fade-in">
-            <div class="card-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><path d="M12 13v6"/><path d="M9 16l3-3 3 3"/></svg></div>
+            <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><path d="M12 13v6"/><path d="M9 16l3-3 3 3"/></svg></div>
             <h3>Cloud Migration</h3>
             <p>Migrate your CX infrastructure to the cloud with zero disruption and enterprise-grade security.</p>
           </div>
@@ -210,12 +228,13 @@
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
-      <a href="/" class="logo"><img src="/images/logo.png" alt="AgentIQ.CX"></a>
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
       <nav class="footer-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-social">
         <a href="https://www.linkedin.com/in/sandeep-shetty-1b692147" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>

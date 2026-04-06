@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a1a"/>
+      <stop offset="100%" style="stop-color:#12122a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="40%" r="50%">
+      <stop offset="0%" style="stop-color:#6c63ff;stop-opacity:0.25"/>
+      <stop offset="100%" style="stop-color:#6c63ff;stop-opacity:0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="75%" cy="60%" r="40%">
+      <stop offset="0%" style="stop-color:#00d4aa;stop-opacity:0.15"/>
+      <stop offset="100%" style="stop-color:#00d4aa;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+
+  <!-- Border -->
+  <rect x="40" y="40" width="1120" height="550" rx="16" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+  <!-- Logo mark -->
+  <text x="80" y="160" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#f0f0f5" letter-spacing="-2">Agent<tspan fill="#6c63ff" font-weight="800">IQ</tspan><tspan fill="#00d4aa" font-size="52">.cx</tspan></text>
+
+  <!-- Divider line -->
+  <line x1="80" y1="195" x2="480" y2="195" stroke="#6c63ff" stroke-width="2" opacity="0.6"/>
+
+  <!-- Tagline -->
+  <text x="80" y="270" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#f0f0f5" letter-spacing="-0.5">CX Modernization &amp;</text>
+  <text x="80" y="326" font-family="Georgia, serif" font-size="42" font-weight="700" fill="#f0f0f5" letter-spacing="-0.5">Agentic AI Consulting</text>
+
+  <!-- Descriptor -->
+  <text x="80" y="400" font-family="Arial, sans-serif" font-size="24" fill="#b8b8d4">Transforming legacy contact centers into intelligent,</text>
+  <text x="80" y="434" font-family="Arial, sans-serif" font-size="24" fill="#b8b8d4">AI-native customer experience operations.</text>
+
+  <!-- Stats row -->
+  <text x="80" y="530" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#6c63ff">20+ Years</text>
+  <text x="80" y="554" font-family="Arial, sans-serif" font-size="14" fill="#7a7a9e">Enterprise CX</text>
+
+  <text x="260" y="530" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#6c63ff">5x Certified</text>
+  <text x="260" y="554" font-family="Arial, sans-serif" font-size="14" fill="#7a7a9e">Google Cloud</text>
+
+  <text x="440" y="530" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#6c63ff">50+ Engineers</text>
+  <text x="440" y="554" font-family="Arial, sans-serif" font-size="14" fill="#7a7a9e">Led</text>
+
+  <!-- Right side icon accent -->
+  <circle cx="980" cy="315" r="180" fill="none" stroke="#6c63ff" stroke-width="1" opacity="0.15"/>
+  <circle cx="980" cy="315" r="130" fill="none" stroke="#6c63ff" stroke-width="1" opacity="0.2"/>
+  <circle cx="980" cy="315" r="80" fill="rgba(108,99,255,0.08)" stroke="#6c63ff" stroke-width="1" opacity="0.4"/>
+  <text x="980" y="340" font-family="Arial, sans-serif" font-size="52" text-anchor="middle" fill="#6c63ff" opacity="0.7">AI</text>
+</svg>
