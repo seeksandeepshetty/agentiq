@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Agentic CX Stack: Architecture Overview | AgentIQ Insights</title>
+  <meta name="description" content="A complete reference architecture for building agentic customer experience systems — from multimodal experience layer through contact center integration, using Google ADK, MCP, and A2A.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://agentiq.cx/insights/agentic-cx-architecture">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+  <meta property="og:title" content="The Agentic CX Stack: Architecture Overview">
+  <meta property="og:description" content="A complete reference architecture for agentic customer experience — experience layer, agentic orchestration, MCP tools, open standards, and contact center integration.">
+  <meta property="og:url" content="https://agentiq.cx/insights/agentic-cx-architecture">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AgentIQ">
+  <meta property="og:image" content="https://agentiq.cx/images/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Agentic CX Stack: Architecture Overview">
+  <meta name="twitter:description" content="A complete reference architecture for building agentic customer experience systems.">
+  <meta name="twitter:image" content="https://agentiq.cx/images/og-default.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="preload" href="/css/styles.css" as="style">
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentiq.cx/" },
+      { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://agentiq.cx/insights" },
+      { "@type": "ListItem", "position": 3, "name": "The Agentic CX Stack: Architecture Overview", "item": "https://agentiq.cx/insights/agentic-cx-architecture" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "The Agentic CX Stack: Architecture Overview",
+    "url": "https://agentiq.cx/insights/agentic-cx-architecture",
+    "datePublished": "2026-01-22",
+    "dateModified": "2026-04-06",
+    "author": {
+      "@type": "Person",
+      "name": "Sandeep Shetty",
+      "jobTitle": "Founder & Principal Consultant",
+      "url": "https://agentiq.cx/about"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "AgentIQ",
+      "url": "https://agentiq.cx"
+    },
+    "description": "A complete reference architecture for building agentic customer experience systems — from multimodal experience layer through contact center integration.",
+    "keywords": ["agentic AI architecture", "multi-agent systems", "Google ADK", "Model Context Protocol", "MCP", "contact center AI", "Vertex AI", "Gemini Live API", "conversational AI", "Google Cloud CX"]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav">
+        <a href="/services">Services</a>
+        <a href="/expertise">Expertise</a>
+        <a href="/insights" class="active">Insights</a>
+        <a href="/about">About</a>
+        <a href="/contact" class="btn btn-primary">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a> <span>/</span> <a href="/insights">Insights</a> <span>/</span> <span>Agentic CX Architecture</span>
+        </nav>
+      </div>
+    </section>
+
+    <article class="section">
+      <div class="container" style="max-width: 760px;">
+
+        <header class="article-header fade-in">
+          <div class="insight-meta" style="margin-bottom: var(--space-md);">
+            <span class="insight-category">Architecture</span>
+            <span class="insight-date">January 2026</span>
+          </div>
+          <h1>The Agentic CX Stack: Architecture Overview</h1>
+          <p class="article-byline">By <a href="/about">Sandeep Shetty</a>, Founder & Principal Consultant</p>
+        </header>
+
+        <div class="article-body fade-in">
+
+          <p>AI agents are reshaping how customers interact with brands. Instead of clicking through menus and filling out forms, customers simply say what they need, and an intelligent agent handles the rest — searching products, checking accounts, processing requests, completing transactions.</p>
+
+          <p>But enabling this experience requires more than wrapping existing APIs with an LLM. This post walks through the complete reference architecture we use when designing agentic CX systems for enterprise environments.</p>
+
+          <h2>The Architectural Layers</h2>
+
+          <p>The agentic CX stack separates into five clean layers, each with clear responsibilities and well-defined interfaces:</p>
+
+          <div class="arch-layers fade-in">
+            <div class="arch-layer">
+              <div class="arch-layer-label">Experience</div>
+              <div class="arch-layer-desc">Multimodal customer-facing interface — voice, video, text</div>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-layer-label">Agentic</div>
+              <div class="arch-layer-desc">AI orchestration and specialized agents</div>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-layer-label">Tool</div>
+              <div class="arch-layer-desc">MCP-based tool execution and integration</div>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-layer-label">Interactions</div>
+              <div class="arch-layer-desc">Open standards: MCP, A2A, governance</div>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-layer-label">Collaboration</div>
+              <div class="arch-layer-desc">Human-in-the-loop and contact center integration</div>
+            </div>
+          </div>
+
+          <h2>Experience Layer: Multimodal AI</h2>
+
+          <p>Two capabilities power the customer-facing experience:</p>
+
+          <p><strong>Gemini Live API</strong> enables real-time multimodal conversations — high-quality streaming audio, natural speech synthesis, real-time video frames for visual context, and bidirectional text messaging. Customers can show a product via webcam, speak naturally, and receive semantically relevant responses — all within a single conversation.</p>
+
+          <p><strong>Vertex AI Search</strong> provides semantic product and knowledge discovery — understanding natural language queries, visual similarity, and customer intent, not just keyword matching.</p>
+
+          <h2>Agentic Layer: The Digital Concierge</h2>
+
+          <p>Built on the <strong>Google Agent Development Kit (ADK)</strong>, the agentic layer is where intelligence meets action. An ADK Orchestrator classifies user intent and routes to specialized agents:</p>
+
+          <ul style="list-style: disc; padding-left: var(--space-lg); margin: var(--space-md) 0; color: var(--text-secondary);">
+            <li style="margin-bottom: var(--space-sm);">Service intents → Service Agent (account management, status, resolution)</li>
+            <li style="margin-bottom: var(--space-sm);">Transactional intents → Transaction Agent (orders, returns, scheduling)</li>
+            <li style="margin-bottom: var(--space-sm);">Escalation intents → Human handoff with full context</li>
+          </ul>
+
+          <p>When switching between agents — or handing off to a human — all relevant context travels with the conversation. The customer never has to repeat themselves.</p>
+
+          <h2>Tool Layer: MCP for Unified Execution</h2>
+
+          <p>The <strong>Model Context Protocol (MCP)</strong> provides unified tool discovery and routing. Tools are registered with a central registry and discovered by agents at runtime. When you add a new capability, you don't modify the agent — you register a new MCP tool, and any agent can discover and use it immediately.</p>
+
+          <p>This dramatically reduces integration cycles. Platform teams evolve capabilities without retraining or redeploying agents. MCP servers typically include: search and knowledge retrieval, CRM and account access, transaction and order management, inventory and scheduling, and backend system connectors.</p>
+
+          <h2>Open Standards: No Vendor Lock-In</h2>
+
+          <p>The architecture is built on open interaction standards that form its governance fabric:</p>
+
+          <p><strong>MCP (Model Context Protocol)</strong> — standardized tool access. Agents query a registry of available tools, understand their capabilities through semantic descriptions, and invoke them through a consistent interface.</p>
+
+          <p><strong>A2A (Agent-to-Agent Protocol)</strong> — enables agent discovery and delegation. Each agent publishes an Agent Card describing its skills and capabilities, enabling dynamic routing between specialized agents.</p>
+
+          <p>These standards mean no vendor lock-in. You can swap implementations, add new integrations, and evolve your stack while maintaining interoperability across the ecosystem.</p>
+
+          <h2>Collaboration Layer: Human Expertise in the Loop</h2>
+
+          <p>AI handles most interactions. When judgment is needed — policy exceptions, complex empathy situations, high-value decisions — the architecture makes it easy to bring humans in without disrupting the customer experience.</p>
+
+          <p>Key patterns include:</p>
+
+          <ul style="list-style: disc; padding-left: var(--space-lg); margin: var(--space-md) 0; color: var(--text-secondary);">
+            <li style="margin-bottom: var(--space-sm);"><strong style="color: var(--text-primary);">Human Escalation</strong> — full handoff to a human agent with complete conversation context</li>
+            <li style="margin-bottom: var(--space-sm);"><strong style="color: var(--text-primary);">Consultation (HITL)</strong> — AI consults a human expert mid-conversation, then continues. Used for policy approvals, exception handling, and high-value decisions.</li>
+            <li style="margin-bottom: var(--text-primary);">color: var(--text-primary);"><strong style="color: var(--text-primary);">Contact Center Integration</strong> — Voice bridges (WebRTC to SIP), context passing, and queue-based routing to specialized human agents</li>
+          </ul>
+
+          <p>The architecture supports direct integration with Genesys Cloud, Twilio Voice, Cisco Webex Contact Center, and other CCaaS platforms via standard SIP/RTP protocols.</p>
+
+          <h2>Key Design Principles</h2>
+
+          <p>What makes this architecture distinctive — and what we apply consistently in enterprise engagements — is its treatment of human–AI collaboration as a deliberate design principle, not a fallback mechanism.</p>
+
+          <p>AI agents handle routine and high-volume interactions at scale. Human agents are engaged intentionally — for judgment, empathy, policy interpretation, or exception handling. The result is not just increased automation, but a more balanced operating model that delivers better customer experiences, improves operational efficiency, and empowers human agents to focus on meaningful, high-value work.</p>
+
+          <div class="article-tech-tags">
+            <strong style="color: var(--text-primary);">Technologies referenced:</strong>
+            <div class="expertise-tags" style="margin-top: var(--space-sm);">
+              <span class="expertise-tag">Google ADK</span>
+              <span class="expertise-tag">Gemini Live API</span>
+              <span class="expertise-tag">Vertex AI Search</span>
+              <span class="expertise-tag">Model Context Protocol (MCP)</span>
+              <span class="expertise-tag">Agent-to-Agent (A2A)</span>
+              <span class="expertise-tag">Google CES</span>
+              <span class="expertise-tag">WebRTC / SIP</span>
+              <span class="expertise-tag">Genesys Cloud</span>
+            </div>
+          </div>
+
+          <div class="article-cta">
+            <p>At AgentIQ, we bring 20+ years of enterprise contact center expertise to the design of agentic CX systems. We architect and deliver solutions using these patterns, adapted to your existing infrastructure and platforms. See our <a href="/expertise">full technology expertise</a> or learn about our <a href="/services">engagement model</a>.</p>
+          </div>
+
+        </div>
+
+        <div class="article-nav fade-in">
+          <a href="/insights/from-chatbots-to-agentic-cx" class="btn btn-secondary">← Previous: From Chatbots to Agentic CX</a>
+          <a href="/insights" class="btn btn-secondary">All Insights →</a>
+        </div>
+
+      </div>
+    </article>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container fade-in">
+        <h2>Ready to Architect Your Agentic CX Stack?</h2>
+        <p>We help enterprises design and deploy agentic AI systems that integrate with your existing contact center infrastructure.</p>
+        <a href="/contact" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
+      <nav class="footer-nav">
+        <a href="/services">Services</a>
+        <a href="/expertise">Expertise</a>
+        <a href="/insights">Insights</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/sandeep-shetty-1b692147" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+      <div class="footer-bottom">&copy; 2026 AgentIQ. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
