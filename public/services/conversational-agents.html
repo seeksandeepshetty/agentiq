@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversational Agents (Dialogflow CX) Implementation Services | AgentIQ</title>
+  <meta name="description" content="AgentIQ designs and deploys Google Cloud Conversational Agents (formerly Dialogflow CX) — virtual agents for voice, chat, and digital channels, integrated with Genesys, Avaya, Five9, and Twilio.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://agentiq.cx/services/conversational-agents">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+
+  <meta property="og:title" content="Conversational Agents (Dialogflow CX) Implementation | AgentIQ">
+  <meta property="og:description" content="Enterprise Conversational Agents implementation — virtual agent design, IVR migration, CCaaS integration with Genesys, Avaya, Five9, Twilio.">
+  <meta property="og:url" content="https://agentiq.cx/services/conversational-agents">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AgentIQ">
+  <meta property="og:image" content="https://agentiq.cx/images/og-default.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Conversational Agents (Dialogflow CX) Implementation | AgentIQ">
+  <meta name="twitter:description" content="Enterprise Conversational Agents design, build, and CCaaS integration services.">
+  <meta name="twitter:image" content="https://agentiq.cx/images/og-default.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/css/styles.css" as="style">
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://agentiq.cx/" },
+      { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://agentiq.cx/services" },
+      { "@type": "ListItem", "position": 3, "name": "Conversational Agents", "item": "https://agentiq.cx/services/conversational-agents" }
+    ]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Conversational Agents (Dialogflow CX) Implementation",
+    "serviceType": "Conversational AI Implementation",
+    "provider": {
+      "@type": "Organization",
+      "name": "AgentIQ",
+      "url": "https://agentiq.cx"
+    },
+    "description": "AgentIQ designs, builds, and deploys Google Cloud Conversational Agents (formerly Dialogflow CX) — enterprise virtual agents for voice, chat, and digital channels integrated with Genesys, Avaya, Five9, Cisco, and Twilio.",
+    "areaServed": "US",
+    "url": "https://agentiq.cx/services/conversational-agents"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between Dialogflow CX and Conversational Agents?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Conversational Agents is Google Cloud's current name for what was previously called Dialogflow CX. Google transitioned the product to the Conversational Agents console in 2025. The underlying technology — flows, pages, intents, entities, and webhooks — is the same. Existing Dialogflow CX agents are fully compatible with the Conversational Agents console. AgentIQ builds new implementations in Conversational Agents and handles migrations from both Dialogflow ES and Dialogflow CX."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can Conversational Agents handle voice calls in my contact center?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Conversational Agents integrates with contact center voice channels via SIP, PSTN, and WebRTC. We connect Conversational Agents to Genesys Cloud, Avaya OneCloud, Five9, Cisco Webex Contact Center, and Twilio Flex to handle inbound call deflection, automated resolution, and smart escalation to live agents — replacing rigid IVR menus with natural, conversational self-service."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you migrate from IVR or Dialogflow ES to Conversational Agents?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We start with intent archaeology — analyzing your existing call recordings, IVR logs, and contact driver data to identify the intents that drive the most volume and where automation delivers the most value. We then build intent-by-intent in Conversational Agents, validate in a staging environment mirroring your CCaaS configuration, and migrate one intent cluster at a time in production to minimize risk. We do not do rip-and-replace."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What integrations does Conversational Agents support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Conversational Agents integrates with any system via webhooks and Cloud Functions — including CRMs (Salesforce, ServiceNow), ticketing systems, order management platforms, authentication services, and internal APIs. It also integrates natively with Google Cloud services including BigQuery, Vertex AI, Agent Search (for RAG), and Customer Experience Insights for analytics."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="main-nav">
+        <a href="/services" class="active">Services</a>
+        <a href="/expertise">Expertise</a>
+        <a href="/insights">Insights</a>
+        <a href="/work">Work</a>
+        <a href="/about">About</a>
+        <a href="/contact" class="btn btn-primary">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-header">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a> <span>/</span> <a href="/services">Services</a> <span>/</span> <span>Conversational Agents</span>
+        </nav>
+        <h1>Conversational Agents (Dialogflow CX) Implementation</h1>
+        <p>Enterprise virtual agent design, build, and deployment — for voice, chat, and digital channels, integrated with your existing contact center platform.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width: 900px;">
+
+        <div class="fade-in">
+          <h2>Conversational Agents: Google Cloud's Enterprise Conversational AI Platform</h2>
+          <hr class="divider" style="margin-left: 0;">
+          <p style="margin-bottom: var(--space-md);">Conversational Agents — formerly known as Dialogflow CX — is Google Cloud's enterprise-grade conversational AI platform. It powers production virtual agents for voice and digital channels at Fortune 500 scale, handling millions of customer interactions with multi-turn dialogue, dynamic intent resolution, and deep system integrations.</p>
+          <p style="margin-bottom: var(--space-md);">Unlike simple FAQ bots or keyword-matching systems, Conversational Agents uses state machine architecture with flows and pages to manage complex, multi-turn conversations — handling authentication, backend lookups, conditional logic, and graceful live-agent escalation within a single coherent experience.</p>
+          <p>AgentIQ implements Conversational Agents for enterprises that need more than a demo — production systems handling real call volume, integrated into Genesys, Avaya, Five9, and Twilio environments, with proper QA, rollback capability, and post-launch optimization.</p>
+        </div>
+
+        <hr class="section-gradient-sep" style="margin: var(--space-xl) 0;">
+
+        <div class="fade-in">
+          <h2>What We Build</h2>
+          <hr class="divider" style="margin-left: 0;">
+          <div class="approach-steps">
+            <div class="approach-step">
+              <div class="approach-step-num">01</div>
+              <h3>New Virtual Agent Implementations</h3>
+              <p>Full design and build of Conversational Agents for your highest-volume contact drivers — from intent architecture and flow design to webhook integrations, authentication flows, and CCaaS handoff.</p>
+            </div>
+            <div class="approach-step">
+              <div class="approach-step-num">02</div>
+              <h3>IVR to Conversational AI Migration</h3>
+              <p>Replace rigid DTMF menus with natural conversational self-service — intent-by-intent, de-risked, without disrupting live operations. We handle DTMF fallbacks, SIP integration, and parallel-run validation.</p>
+            </div>
+            <div class="approach-step">
+              <div class="approach-step-num">03</div>
+              <h3>Dialogflow ES / CX Migrations</h3>
+              <p>Migrate existing Dialogflow ES agents or early Dialogflow CX deployments to the current Conversational Agents platform — preserving working intent logic while modernizing architecture and integrations.</p>
+            </div>
+            <div class="approach-step">
+              <div class="approach-step-num">04</div>
+              <h3>CCaaS Integration</h3>
+              <p>Connect Conversational Agents to your contact center platform — Genesys Cloud, Avaya OneCloud, Five9, Cisco Webex, or Twilio Flex — for inbound voice handling, chat, and intelligent escalation to live agents.</p>
+            </div>
+          </div>
+        </div>
+
+        <hr class="section-gradient-sep" style="margin: var(--space-xl) 0;">
+
+        <div class="fade-in">
+          <h2>Platforms We Integrate</h2>
+          <hr class="divider" style="margin-left: 0;">
+          <div class="expertise-tags">
+            <span class="expertise-tag">Genesys Cloud</span>
+            <span class="expertise-tag">Avaya OneCloud</span>
+            <span class="expertise-tag">Five9</span>
+            <span class="expertise-tag">Cisco Webex Contact Center</span>
+            <span class="expertise-tag">Twilio Flex</span>
+            <span class="expertise-tag">Salesforce Service Cloud</span>
+            <span class="expertise-tag">ServiceNow</span>
+            <span class="expertise-tag">Vertex AI / Agent Search</span>
+          </div>
+        </div>
+
+        <hr class="section-gradient-sep" style="margin: var(--space-xl) 0;">
+
+        <div class="fade-in">
+          <h2>Frequently Asked Questions</h2>
+          <hr class="divider" style="margin-left: 0;">
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-1">What is the difference between Dialogflow CX and Conversational Agents?</button>
+          <div class="faq-answer" id="faq-1">Conversational Agents is Google Cloud's current name for what was previously called Dialogflow CX. The underlying technology is the same — flows, pages, intents, and webhooks. Google transitioned the product to the Conversational Agents console in 2025. Existing Dialogflow CX agents are fully compatible, and AgentIQ builds new implementations in Conversational Agents and handles migrations from Dialogflow ES and CX.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-2">Can Conversational Agents handle voice calls in my contact center?</button>
+          <div class="faq-answer" id="faq-2">Yes. Conversational Agents integrates with contact center voice channels via SIP and PSTN. We connect it to Genesys Cloud, Avaya OneCloud, Five9, Cisco Webex Contact Center, and Twilio Flex to handle inbound calls, automated resolution, and smart escalation to live agents — replacing rigid IVR menus with natural conversational self-service.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-3">How do you migrate from IVR to Conversational Agents?</button>
+          <div class="faq-answer" id="faq-3">We start with intent archaeology — analyzing call recordings, IVR logs, and contact driver data to identify the highest-value automation opportunities. We build intent-by-intent, validate in staging against your CCaaS configuration, and migrate one intent cluster at a time in production to minimize risk. No rip-and-replace.</div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false" aria-controls="faq-4">What backend systems can Conversational Agents integrate with?</button>
+          <div class="faq-answer" id="faq-4">Any system that exposes an API. We integrate Conversational Agents with CRMs (Salesforce, ServiceNow), order management platforms, authentication services, ticketing systems, and internal APIs via webhooks and Cloud Functions. It also integrates natively with Vertex AI and Agent Search for knowledge-grounded responses.</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container">
+        <div class="section-header fade-in">
+          <h2>Related Reading</h2>
+        </div>
+        <div class="insights-grid-3 fade-in">
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Implementation</span>
+              <span class="insight-date">March 2026</span>
+            </div>
+            <h3 class="insight-title"><a href="/insights/ivr-to-conversational-ai">From IVR to Conversational AI: The Migration Playbook</a></h3>
+            <p class="insight-excerpt">The step-by-step approach to replacing DTMF-based IVR trees with conversational AI — without disrupting live operations.</p>
+            <a href="/insights/ivr-to-conversational-ai" class="insight-read-more">Read article →</a>
+          </article>
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Strategy</span>
+              <span class="insight-date">February 2026</span>
+            </div>
+            <h3 class="insight-title"><a href="/insights/contact-center-ai-readiness">Is Your Contact Center Ready for Agentic AI?</a></h3>
+            <p class="insight-excerpt">A practical readiness assessment across five dimensions every CX leader should evaluate before deploying agentic AI.</p>
+            <a href="/insights/contact-center-ai-readiness" class="insight-read-more">Read article →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: var(--bg-secondary);">
+      <div class="container" style="max-width: 900px;">
+        <div class="article-inline-cta fade-in">
+          <p>Need a faster path to production? Our <strong>Industry Starter Agents</strong> give you a pre-built intent architecture for retail, healthcare, telecom, financial services, or insurance — adapted to your platform in 4–8 weeks.</p>
+          <a href="/accelerators" class="btn btn-secondary">See all accelerators →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container fade-in">
+        <h2>Ready to Build Your Conversational Agent?</h2>
+        <p>Tell us about your contact center environment, top contact drivers, and current IVR setup — we'll map out an implementation that works with your existing infrastructure.</p>
+        <a href="/contact" class="btn btn-primary">Start a Conversation</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
+      <nav class="footer-nav">
+        <a href="/services">Services</a>
+        <a href="/expertise">Expertise</a>
+        <a href="/insights">Insights</a>
+        <a href="/work">Work</a>
+        <a href="/about">About</a>
+        <a href="/contact">Contact</a>
+        <a href="/accelerators">Accelerators</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+      <div class="footer-social"></div>
+      <div class="footer-bottom">&copy; 2026 AgentIQ. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

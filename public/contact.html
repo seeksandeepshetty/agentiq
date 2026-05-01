@@ -56,23 +56,26 @@
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <header class="header">
     <div class="container">
       <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
-      <nav class="nav">
+      <nav class="nav" id="main-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/insights">Insights</a>
+        <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact" class="btn btn-primary active">Get in Touch</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <section class="page-header">
       <div class="container">
@@ -119,6 +122,28 @@
                 <input type="text" id="role" name="role">
               </div>
               <div class="form-group">
+                <label for="situation">What best describes your situation?</label>
+                <select id="situation" name="situation">
+                  <option value="" disabled selected>Select one…</option>
+                  <option value="evaluating-ai">Evaluating AI for our contact center</option>
+                  <option value="planning-migration">Planning a contact center migration</option>
+                  <option value="google-cloud-partner">Looking for a Google Cloud CX partner</option>
+                  <option value="agent-assist">Interested in Agent Assist / agent empowerment</option>
+                  <option value="something-else">Something else</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="center-size">Approximate size of your contact center</label>
+                <select id="center-size" name="center_size">
+                  <option value="" disabled selected>Select one…</option>
+                  <option value="under-50">Under 50 agents</option>
+                  <option value="50-500">50–500 agents</option>
+                  <option value="500-5000">500–5,000 agents</option>
+                  <option value="5000-plus">5,000+ agents</option>
+                  <option value="unknown">Not sure / exploring</option>
+                </select>
+              </div>
+              <div class="form-group">
                 <label for="message">Tell us more</label>
                 <textarea id="message" name="message" placeholder="Describe your situation, goals, or questions..."></textarea>
               </div>
@@ -143,6 +168,7 @@
         <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/accelerators">Accelerators</a>
         <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-bottom">&copy; 2026 AgentIQ. All rights reserved.</div>

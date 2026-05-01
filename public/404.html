@@ -15,22 +15,26 @@
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <header class="header scrolled">
     <div class="container">
       <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
-      <nav class="nav">
+      <nav class="nav" id="main-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
+        <a href="/insights">Insights</a>
+        <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact" class="btn btn-primary">Get in Touch</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
     <section class="hero" style="min-height: 80vh;">
       <div class="container">
         <h1>404</h1>
@@ -49,8 +53,11 @@
       <nav class="footer-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
+        <a href="/insights">Insights</a>
+        <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/accelerators">Accelerators</a>
         <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-bottom">&copy; 2026 AgentIQ. All rights reserved.</div>

@@ -17,13 +17,15 @@
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <header class="header">
     <div class="container">
       <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
-      <nav class="nav">
+      <nav class="nav" id="main-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/insights">Insights</a>
@@ -33,7 +35,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <section class="page-header">
       <div class="container">
@@ -50,7 +52,7 @@
         <div class="fade-in">
 
           <h2>Who We Are</h2>
-          <p>AgentIQ.CX is a CX modernization and agentic AI consulting firm founded by Sandeep Shetty. We operate the website <strong>agentiq.cx</strong>. We are not affiliated with Agent IQ, Inc. (agentiq.com) or any other similarly named entity.</p>
+          <p>AgentIQ.CX is a CX modernization and agentic AI consulting firm. We operate the website <strong>agentiq.cx</strong>. We are not affiliated with Agent IQ, Inc. (agentiq.com) or any other similarly named entity.</p>
 
           <h2>Information We Collect</h2>
           <p>We collect only the information you voluntarily provide through our contact form:</p>
@@ -102,6 +104,7 @@
         <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/accelerators">Accelerators</a>
         <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-bottom">&copy; 2026 AgentIQ. All rights reserved.</div>

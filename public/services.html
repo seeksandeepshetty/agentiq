@@ -89,7 +89,7 @@
       {
         "@type": "Question",
         "name": "Do you integrate with existing contact center platforms?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We have hands-on integration experience with Genesys, Avaya, Cisco, Twilio, UJET, and other major CCaaS platforms. We work with your existing infrastructure, not against it." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We have hands-on integration experience with Genesys, Avaya, Five9, Cisco, Twilio, UJET, and other major CCaaS platforms. We work with your existing infrastructure, not against it." }
       }
     ]
   }
@@ -97,23 +97,26 @@
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <header class="header">
     <div class="container">
       <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
-      <nav class="nav">
+      <nav class="nav" id="main-nav">
         <a href="/services" class="active">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/insights">Insights</a>
+        <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact" class="btn btn-primary">Get in Touch</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <section class="page-header">
       <div class="container">
@@ -127,47 +130,100 @@
 
     <section class="section">
       <div class="container">
+        <h2 class="sr-only">Service Offerings</h2>
         <div class="services-grid">
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
-            <h3>CX Modernization</h3>
-            <p>Transform legacy customer experience into intelligent, seamless journeys across every channel. We assess your current CX landscape, map customer journeys, identify friction points, and design a modernization roadmap that delivers measurable results.</p>
+            <h3>Deliver the Seamless Experiences Your Customers Already Expect</h3>
+            <p>Map your full customer journey, surface every friction point, and redesign CX from the ground up — with a prioritized roadmap that delivers measurable results, not just recommendations.</p>
+            <p style="margin-top: var(--space-sm); font-size: 0.85rem; color: var(--text-muted);"><strong style="color: var(--accent-secondary);">How:</strong> Current-state assessment → journey mapping → prioritized modernization roadmap with KPIs.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v2"/><path d="M15 2v2"/><path d="M9 20v2"/><path d="M15 20v2"/><path d="M2 9h2"/><path d="M2 15h2"/><path d="M20 9h2"/><path d="M20 15h2"/></svg></div>
-            <h3>Agentic AI</h3>
-            <p>Design and deploy autonomous AI agents that reason, decide, and act on behalf of your business. From single-purpose bots to multi-agent ecosystems, we architect intelligent systems that handle complex customer interactions end-to-end.</p>
+            <h3>Automate Up to 80% of Routine Customer Interactions</h3>
+            <p>Deploy intelligent AI agents that handle common inquiries end-to-end — from single-intent virtual agents to multi-agent ecosystems that manage complex customer journeys without human intervention.</p>
+            <p style="margin-top: var(--space-sm); font-size: 0.85rem; color: var(--text-muted);"><strong style="color: var(--accent-secondary);">How:</strong> Identify top contact drivers → build targeted agents for highest-ROI intents first → expand incrementally.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-            <h3>Agent Empowerment</h3>
-            <p>Supercharge your human agents with AI-powered coaching, real-time assist, and knowledge at their fingertips. We implement Agent Assist, AI Coach, smart summarization, and sentiment analysis to elevate every interaction.</p>
+            <h3>Give Every Agent the Best Answer, Instantly</h3>
+            <p>Real-time knowledge assist, live sentiment scoring, AI coaching, and automated call summarization cut handle time and eliminate manual after-call work — without replacing your existing CCaaS platform.</p>
+            <p style="margin-top: var(--space-sm); font-size: 0.85rem; color: var(--text-muted);"><strong style="color: var(--accent-secondary);">How:</strong> Google Agent Assist integrated into Genesys, Avaya, Five9, Cisco, or Twilio — no platform replacement required.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-            <h3>Next-Gen Contact Center</h3>
-            <p>Reimagine your contact center with cloud-native platforms, intelligent routing, and omnichannel orchestration. We design and deploy modern contact center architectures that integrate voice, chat, email, and messaging into a unified experience.</p>
+            <h3>Retire the IVR. Build Something Customers Actually Like.</h3>
+            <p>Replace rigid DTMF menus with cloud-native platforms, generative AI virtual agents, and unified omnichannel orchestration — voice, chat, email, and messaging on one intelligent system.</p>
+            <p style="margin-top: var(--space-sm); font-size: 0.85rem; color: var(--text-muted);"><strong style="color: var(--accent-secondary);">How:</strong> Architecture design → CCaaS deployment → omnichannel integration → production go-live.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
-            <h3>CX Insights & Analytics</h3>
-            <p>Turn every customer interaction into actionable intelligence that drives decisions. We build analytics pipelines, conversation intelligence platforms, and real-time dashboards that surface what matters most.</p>
+            <h3>Turn Every Conversation Into a Business Decision</h3>
+            <p>Unify call data, sentiment signals, and agent performance into real-time dashboards that surface what matters — driving better coaching, staffing, compliance, and product decisions.</p>
+            <p style="margin-top: var(--space-sm); font-size: 0.85rem; color: var(--text-muted);"><strong style="color: var(--accent-secondary);">How:</strong> Analytics pipelines on Google CES Insights, BigQuery, and Looker — connected to your existing data stack.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><path d="M12 13v6"/><path d="M9 16l3-3 3 3"/></svg></div>
-            <h3>Cloud Migration</h3>
-            <p>Migrate your CX infrastructure to the cloud with zero disruption. We handle architecture design, platform selection, data migration, integration, and cutover planning for a smooth transition.</p>
+            <h3>Move Off Legacy Infrastructure, Risk-Free</h3>
+            <p>Migrate from on-premise Avaya, Cisco, Five9, or custom IVR to a modern cloud contact center — phased, de-risked, and with hands-on go-live support at every step of the migration.</p>
+            <p style="margin-top: var(--space-sm); font-size: 0.85rem; color: var(--text-muted);"><strong style="color: var(--accent-secondary);">How:</strong> SBC integration → phased intent migration → data migration → cutover planning → production support.</p>
           </div>
 
         </div>
       </div>
     </section>
+
+    <!-- Product Deep Dives -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Google Cloud</span>
+          <h2>Product-Specific Expertise</h2>
+          <hr class="divider">
+          <p>Deep implementation experience across the Google Cloud CX stack.</p>
+        </div>
+        <div class="insights-grid-3 fade-in">
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Agentic AI</span>
+            </div>
+            <h3 class="insight-title"><a href="/services/gecx">Gemini Enterprise for Customer Experience (GECX)</a></h3>
+            <p class="insight-excerpt">End-to-end GECX implementation — CX Agent Studio, Agent Assist, and Customer Experience Insights, integrated with your CCaaS platform.</p>
+            <a href="/services/gecx" class="insight-read-more">Learn more →</a>
+          </article>
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Conversational AI</span>
+            </div>
+            <h3 class="insight-title"><a href="/services/conversational-agents">Conversational Agents (Dialogflow CX)</a></h3>
+            <p class="insight-excerpt">Virtual agent design, build, IVR migration, and CCaaS integration for Genesys, Avaya, Five9, Cisco, and Twilio environments.</p>
+            <a href="/services/conversational-agents" class="insight-read-more">Learn more →</a>
+          </article>
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Agent Empowerment</span>
+            </div>
+            <h3 class="insight-title"><a href="/contact">Agent Assist &amp; CX Insights</a></h3>
+            <p class="insight-excerpt">Real-time AI support for live agents and conversation analytics — deployed into Genesys, Salesforce, and ServiceNow agent desktops.</p>
+            <a href="/contact" class="insight-read-more">Get in touch →</a>
+          </article>
+          <article class="insight-card-compact">
+            <div class="insight-meta"><span class="insight-category">Accelerators</span></div>
+            <h3 class="insight-title"><a href="/accelerators">Contact Center AI Accelerators</a></h3>
+            <p class="insight-excerpt">Pre-built, configurable starting points — Agent Assist, Human-in-the-Loop, and industry starter agents for retail, healthcare, and telecom.</p>
+            <a href="/accelerators" class="insight-read-more">See accelerators →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-gradient-sep">
 
     <!-- How We Work -->
     <section class="section" style="background: var(--bg-secondary);">
@@ -252,28 +308,28 @@
         </div>
 
         <div class="faq-item fade-in">
-          <div class="faq-question">What industries do you work with?</div>
-          <div class="faq-answer">We work across industries including telecom, healthcare, retail, financial services, and technology. Our CX transformation methodology is industry-agnostic, while our solutions are tailored to each sector's specific requirements.</div>
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-1">What industries do you work with?</button>
+          <div class="faq-answer" id="faq-1">We work across industries including telecom, healthcare, retail, financial services, and technology. Our CX transformation methodology is industry-agnostic, while our solutions are tailored to each sector's specific requirements.</div>
         </div>
 
         <div class="faq-item fade-in">
-          <div class="faq-question">What size companies do you typically work with?</div>
-          <div class="faq-answer">We primarily work with mid-market and enterprise organizations that have established contact center operations and are looking to modernize with AI and cloud-native platforms.</div>
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-2">What size companies do you typically work with?</button>
+          <div class="faq-answer" id="faq-2">We primarily work with mid-market and enterprise organizations that have established contact center operations and are looking to modernize with AI and cloud-native platforms.</div>
         </div>
 
         <div class="faq-item fade-in">
-          <div class="faq-question">Which cloud platforms do you support?</div>
-          <div class="faq-answer">We have deep expertise in Google Cloud (our primary platform), with additional capabilities across AWS and Microsoft Azure. We recommend the platform that best fits your existing infrastructure and goals.</div>
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-3">Which cloud platforms do you support?</button>
+          <div class="faq-answer" id="faq-3">We have deep expertise in Google Cloud (our primary platform), with additional capabilities across AWS and Microsoft Azure. We recommend the platform that best fits your existing infrastructure and goals.</div>
         </div>
 
         <div class="faq-item fade-in">
-          <div class="faq-question">How long does a typical engagement take?</div>
-          <div class="faq-answer">Our four-phase engagement model typically runs 6–10 weeks from Discovery through a working Pilot. Discovery and Solution Architecture each take 1–2 weeks, followed by a 2–6 week Pilot. Scaling to full production is an ongoing program shaped by your roadmap and pace.</div>
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-4">How long does a typical engagement take?</button>
+          <div class="faq-answer" id="faq-4">Our four-phase engagement model typically runs 6–10 weeks from Discovery through a working Pilot. Discovery and Solution Architecture each take 1–2 weeks, followed by a 2–6 week Pilot. Scaling to full production is an ongoing program shaped by your roadmap and pace.</div>
         </div>
 
         <div class="faq-item fade-in">
-          <div class="faq-question">Do you integrate with existing contact center platforms?</div>
-          <div class="faq-answer">Yes. We have hands-on integration experience with Genesys, Avaya, Cisco, Twilio, UJET, and other major CCaaS platforms. We work with your existing infrastructure, not against it.</div>
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-5">Do you integrate with existing contact center platforms?</button>
+          <div class="faq-answer" id="faq-5">Yes. We have hands-on integration experience with Genesys, Avaya, Five9, Cisco, Twilio, UJET, and other major CCaaS platforms. We work with your existing infrastructure, not against it.</div>
         </div>
       </div>
     </section>
@@ -282,8 +338,8 @@
     <section class="cta-section">
       <div class="container fade-in">
         <h2>Not Sure Where to Start?</h2>
-        <p>Let's have a conversation about your CX challenges. No pitch, no pressure — just a thoughtful discussion about what's possible.</p>
-        <a href="/contact" class="btn btn-primary">Get in Touch</a>
+        <p>Let's have a conversation about your CX challenges. No pitch, no pressure — just a thoughtful discussion about what's possible and whether we're the right fit.</p>
+        <a href="/contact" class="btn btn-primary">Book a Discovery Call</a>
       </div>
     </section>
 
@@ -299,10 +355,10 @@
         <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/accelerators">Accelerators</a>
         <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-social">
-        <a href="https://www.linkedin.com/in/sandeep-shetty-1b692147" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
       </div>
       <div class="footer-bottom">&copy; 2026 AgentIQ. All rights reserved.</div>
     </div>

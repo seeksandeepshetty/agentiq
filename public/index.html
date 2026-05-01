@@ -40,7 +40,7 @@
     "name": "AgentIQ",
     "alternateName": ["AgentIQ.CX", "AgentIQ CX"],
     "url": "https://agentiq.cx",
-    "description": "CX Modernization & Agentic AI Consulting by Sandeep Shetty",
+    "description": "CX Modernization & Agentic AI Consulting",
     "publisher": {
       "@type": "Organization",
       "name": "AgentIQ",
@@ -62,14 +62,50 @@
     "description": "AgentIQ helps enterprises modernize customer experience through intelligent agent systems, contact center transformation, and Google Cloud AI solutions.",
     "founder": {
       "@type": "Person",
-      "name": "Sandeep Shetty",
-      "jobTitle": "Founder & Principal Consultant",
-      "sameAs": "https://www.linkedin.com/in/sandeep-shetty-1b692147"
+      "jobTitle": "Founder & Principal Consultant"
     },
-    "sameAs": [
-      "https://www.linkedin.com/in/sandeep-shetty-1b692147"
-    ],
     "areaServed": "US"
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is AgentIQ?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AgentIQ is a boutique CX modernization and agentic AI consulting firm. We help enterprises transform legacy contact centers into intelligent, AI-native customer experience operations powered by multi-agent systems and cloud-native platforms like Google Cloud CES, Dialogflow CX, and Vertex AI."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is agentic AI for customer experience?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Agentic AI refers to AI systems that can autonomously plan and execute multi-step tasks on behalf of users. In customer experience, agentic AI goes beyond simple chatbots — it orchestrates multiple specialized AI agents to resolve complex customer inquiries end-to-end, integrating with backend systems, handling escalations, and learning from every interaction."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What contact center platforms does AgentIQ work with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AgentIQ has deep expertise in Google Cloud Customer Engagement Suite (CES), Dialogflow CX, Vertex AI, Gemini, Genesys Cloud, Avaya, Cisco, and Twilio. We help enterprises integrate agentic AI into their existing platforms without requiring a full rip-and-replace."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How does AgentIQ help with contact center modernization?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AgentIQ offers end-to-end CX modernization services: journey mapping and roadmap design, agentic AI deployment, agent empowerment tools like Google Agent Assist, next-generation contact center platform migration, CX analytics, and cloud migration from legacy on-premise systems like Avaya and Cisco."
+        }
+      }
+    ]
   }
   </script>
 
@@ -85,30 +121,34 @@
     "description": "CX Modernization & Agentic AI Consulting. We help enterprises modernize customer experience through intelligent agent systems, contact center transformation, and Google Cloud AI solutions.",
     "founder": {
       "@type": "Person",
-      "name": "Sandeep Shetty",
-      "jobTitle": "Founder & Principal Consultant",
-      "sameAs": "https://www.linkedin.com/in/sandeep-shetty-1b692147"
+      "jobTitle": "Founder & Principal Consultant"
     },
     "email": "info@agentiq.cx",
     "areaServed": "US",
-    "sameAs": [
-      "https://www.linkedin.com/in/sandeep-shetty-1b692147"
-    ],
     "serviceType": [
       "CX Modernization",
       "Agentic AI Consulting",
       "Contact Center Transformation",
       "Conversational AI",
+      "Google Cloud GECX Implementation",
+      "Conversational Agents Deployment",
+      "Agent Assist Implementation",
       "Cloud Migration"
     ],
     "knowsAbout": [
+      "Gemini Enterprise for Customer Experience (GECX)",
       "Google Cloud Customer Engagement Suite",
-      "Dialogflow CX",
+      "Conversational Agents (Dialogflow CX)",
+      "Agent Assist",
+      "Customer Experience Insights",
+      "Agent Search",
       "Vertex AI",
       "Gemini",
+      "CCAI Platform",
       "Multi-Agent Systems",
       "Genesys",
       "Avaya",
+      "Five9",
       "Cisco",
       "Twilio"
     ]
@@ -117,24 +157,27 @@
 </head>
 <body>
 
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
   <!-- Header -->
   <header class="header">
     <div class="container">
       <a href="/" class="logo">Agent<span class="logo-iq">IQ</span><span class="logo-cx">.CX</span></a>
-      <button class="nav-toggle" aria-label="Toggle navigation">
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
-      <nav class="nav">
+      <nav class="nav" id="main-nav">
         <a href="/services">Services</a>
         <a href="/expertise">Expertise</a>
         <a href="/insights">Insights</a>
+        <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact" class="btn btn-primary">Get in Touch</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main-content">
 
     <!-- Hero -->
     <section class="hero">
@@ -155,98 +198,93 @@
     <section class="section">
       <div class="container">
         <div class="section-header fade-in">
+          <span class="section-eyebrow">Services</span>
           <h2>What We Do</h2>
           <hr class="divider">
           <p>Legacy contact centers are costly, rigid, and frustrating for customers. We design and deploy intelligent agent systems that reduce costs, improve customer satisfaction, and scale with your business.</p>
         </div>
 
-        <!-- Services Grid -->
-        <div class="services-grid">
+        <!-- Services Bento Grid -->
+        <div class="services-bento">
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
-            <h3>CX Modernization</h3>
-            <p>Transform legacy customer experience into intelligent, seamless journeys across every channel.</p>
+            <h3>Deliver the Seamless Experiences Your Customers Already Expect</h3>
+            <p>Map your full customer journey, surface every friction point, and redesign CX from the ground up — with a prioritized roadmap that delivers measurable results, not just recommendations.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v2"/><path d="M15 2v2"/><path d="M9 20v2"/><path d="M15 20v2"/><path d="M2 9h2"/><path d="M2 15h2"/><path d="M20 9h2"/><path d="M20 15h2"/></svg></div>
-            <h3>Agentic AI</h3>
-            <p>Design and deploy autonomous AI agents that reason, decide, and act on behalf of your business.</p>
+            <h3>Automate Up to 80% of Routine Customer Interactions</h3>
+            <p>Deploy intelligent AI agents that handle common inquiries end-to-end — freeing your team for the complex conversations that need human judgment.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-            <h3>Agent Empowerment</h3>
-            <p>Supercharge your human agents with AI-powered coaching, real-time assist, and knowledge at their fingertips.</p>
+            <h3>Give Every Agent the Best Answer, Instantly</h3>
+            <p>Real-time knowledge assist, live sentiment scoring, and automated call summarization cut handle time and eliminate manual after-call work — without replacing your existing platform.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
-            <h3>Next-Gen Contact Center</h3>
-            <p>Reimagine your contact center with cloud-native platforms, intelligent routing, and omnichannel orchestration.</p>
+            <h3>Retire the IVR. Build Something Customers Actually Like.</h3>
+            <p>Replace rigid DTMF menus with cloud-native platforms, generative AI virtual agents, and unified omnichannel orchestration — voice, chat, email, and messaging on one intelligent system.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg></div>
-            <h3>CX Insights & Analytics</h3>
-            <p>Turn every customer interaction into actionable intelligence that drives decisions.</p>
+            <h3>Turn Every Conversation Into a Business Decision</h3>
+            <p>Unify call data, sentiment signals, and agent performance into real-time dashboards that surface what matters — and drive better coaching, staffing, and product decisions.</p>
           </div>
 
           <div class="card fade-in">
             <div class="card-icon"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/><path d="M12 13v6"/><path d="M9 16l3-3 3 3"/></svg></div>
-            <h3>Cloud Migration</h3>
-            <p>Migrate your CX infrastructure to the cloud with zero disruption and enterprise-grade security.</p>
+            <h3>Move Off Legacy Infrastructure, Risk-Free</h3>
+            <p>Migrate from on-premise Avaya, Cisco, or custom IVR to a modern cloud contact center — phased, de-risked, and with full go-live support at every step.</p>
           </div>
 
         </div>
 
         <div style="text-align: center; margin-top: var(--space-xl);" class="fade-in">
-          <a href="/services" class="btn btn-secondary">Learn More About Our Services</a>
+          <a href="/services" class="btn btn-secondary">Explore All Services</a>
         </div>
       </div>
     </section>
 
-    <!-- Why It Matters -->
-    <section class="section" style="background: var(--bg-secondary);">
-      <div class="container">
-        <div class="section-header fade-in">
-          <h2>The Problem We Solve</h2>
-          <hr class="divider">
-        </div>
-        <div style="max-width: 800px; margin: 0 auto;" class="fade-in">
-          <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--space-md);">Most enterprises recognize the opportunity to modernize customer experience — but the gap between recognizing it and executing is enormous. Legacy IVR systems, fragmented contact center platforms, and the rapid pace of conversational AI and agentic AI innovation make it hard to know where to start.</p>
-          <p style="color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--space-md);">AgentIQ bridges that gap. We bring 20+ years of hands-on enterprise CX architecture — across contact center platforms like Genesys, Avaya, and Cisco — directly to organizations that need it, without the overhead of large consulting firms. Whether you need IVR modernization, customer service automation, a conversational AI deployment, or a full cloud migration, we architect and deliver solutions that work with your existing infrastructure.</p>
-          <p style="color: var(--text-secondary); line-height: 1.8;">Our founder is 5x Google Cloud certified with deep expertise in Google's Customer Engagement Suite, Vertex AI, Gemini, and the latest multi-agent frameworks — making AgentIQ uniquely positioned to help enterprises move from legacy systems to AI-native operations.</p>
-        </div>
-      </div>
-    </section>
+
+    <hr class="section-gradient-sep">
 
     <!-- Technology Expertise -->
     <section class="section" style="background: var(--bg-secondary);">
       <div class="container">
         <div class="section-header fade-in">
+          <span class="section-eyebrow">Stack</span>
           <h2>Technology Expertise</h2>
           <hr class="divider">
           <p>Deep, hands-on experience across the platforms that power modern customer experience.</p>
         </div>
         <div class="tech-strip fade-in">
-          <span class="tech-item">Google Cloud CES</span>
-          <span class="tech-item">Dialogflow CX</span>
+          <span class="tech-item">GECX</span>
+          <span class="tech-item">Conversational Agents</span>
+          <span class="tech-item">Customer Engagement Suite</span>
+          <span class="tech-item">Agent Assist</span>
+          <span class="tech-item">CX Insights</span>
           <span class="tech-item">Vertex AI</span>
           <span class="tech-item">Gemini</span>
           <span class="tech-item">Google ADK</span>
           <span class="tech-item">Genesys</span>
           <span class="tech-item">Avaya</span>
+          <span class="tech-item">Five9</span>
           <span class="tech-item">Cisco</span>
           <span class="tech-item">Twilio</span>
-          <span class="tech-item">UJET</span>
         </div>
         <div style="text-align: center; margin-top: var(--space-lg);" class="fade-in">
           <a href="/expertise" class="btn btn-secondary">Explore Our Expertise</a>
         </div>
       </div>
     </section>
+
+    <hr class="section-gradient-sep">
 
     <!-- Credibility -->
     <section class="section">
@@ -272,6 +310,54 @@
       </div>
     </section>
 
+    <hr class="section-gradient-sep">
+
+    <!-- Latest Insights -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Insights</span>
+          <h2>Latest Thinking on Agentic AI & CX</h2>
+          <hr class="divider">
+          <p>Practical perspectives on agentic AI, contact center transformation, and modern CX architecture.</p>
+        </div>
+        <div class="insights-grid-3 fade-in">
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Architecture</span>
+              <span class="insight-date">January 2026</span>
+            </div>
+            <h3 class="insight-title"><a href="/insights/agentic-cx-architecture">The Agentic CX Stack: Architecture Overview</a></h3>
+            <p class="insight-excerpt">A complete reference architecture for building agentic customer experience systems — from multimodal experience layer through contact center integration.</p>
+            <a href="/insights/agentic-cx-architecture" class="insight-read-more">Read article →</a>
+          </article>
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Strategy</span>
+              <span class="insight-date">February 2026</span>
+            </div>
+            <h3 class="insight-title"><a href="/insights/contact-center-ai-readiness">Is Your Contact Center Ready for Agentic AI?</a></h3>
+            <p class="insight-excerpt">A practical readiness assessment across five dimensions every CX leader should evaluate before deploying agentic AI in their contact center.</p>
+            <a href="/insights/contact-center-ai-readiness" class="insight-read-more">Read article →</a>
+          </article>
+          <article class="insight-card-compact">
+            <div class="insight-meta">
+              <span class="insight-category">Implementation</span>
+              <span class="insight-date">March 2026</span>
+            </div>
+            <h3 class="insight-title"><a href="/insights/ivr-to-conversational-ai">From IVR to Conversational AI: The Migration Playbook</a></h3>
+            <p class="insight-excerpt">The step-by-step approach to replacing DTMF-based IVR trees with conversational AI — without disrupting live operations or blowing your budget.</p>
+            <a href="/insights/ivr-to-conversational-ai" class="insight-read-more">Read article →</a>
+          </article>
+        </div>
+        <div style="text-align: center; margin-top: var(--space-xl);" class="fade-in">
+          <a href="/insights" class="btn btn-secondary">All Insights</a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-gradient-sep">
+
     <!-- CTA -->
     <section class="cta-section">
       <div class="container fade-in">
@@ -294,10 +380,10 @@
         <a href="/work">Work</a>
         <a href="/about">About</a>
         <a href="/contact">Contact</a>
+        <a href="/accelerators">Accelerators</a>
         <a href="/privacy">Privacy</a>
       </nav>
       <div class="footer-social">
-        <a href="https://www.linkedin.com/in/sandeep-shetty-1b692147" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
       </div>
       <div class="footer-bottom">
         &copy; 2026 AgentIQ. All rights reserved.
